@@ -1,0 +1,8 @@
+data/*.csv
+data/*.gz
+outputs/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+notebooks/*.csv
