@@ -4,6 +4,10 @@ Predict the probability that an ad impression is clicked, then turn the model in
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-tuned-2a78d6) ![XGBoost](https://img.shields.io/badge/XGBoost-✓-eb6834) ![CatBoost](https://img.shields.io/badge/CatBoost-✓-eda100) ![Optuna](https://img.shields.io/badge/Optuna-TPE-1baf7a)
 
+![Case study walk-through](assets/walkthrough.gif)
+
+[Watch the 40-second walk-through (MP4)](assets/walkthrough.mp4): problem, key findings, charts and recommendations.
+
 ## TL;DR
 - **463K impressions, 6.8% CTR (14:1 imbalance)**, train = 2–7 Jul, test = the following weekend.
 - Showed that the "obvious" user-CTR features **leak the label**: a random split scores **AUC 0.95**, the same model on future days scores **0.50**. Every click-history feature here is built strictly from earlier days.
